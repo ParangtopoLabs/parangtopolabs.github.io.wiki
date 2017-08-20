@@ -9,4 +9,4 @@ Untuk sumber pakan lebah madu dapat membaca [4][5]
 2. Budidaya Lebah Madu Trigona SRE 1, [https://www.youtube.com/watch?v=kCMkoKWv-JU](https://www.youtube.com/watch?v=kCMkoKWv-JU)
 3. Hewan dalam Al-Qur'an dan Hadits -3, [https://haedarrauf.wordpress.com/2015/10/27/hewan-dalam-alquran-dan-hadits-3-lebah-madu/](https://haedarrauf.wordpress.com/2015/10/27/hewan-dalam-alquran-dan-hadits-3-lebah-madu/)
 4. Tanaman Pakan Lebah Madu, [http://bunghatta.ac.id/artikel-141-tanaman_pakan_lebah_madu.html](http://bunghatta.ac.id/artikel-141-tanaman_pakan_lebah_madu.html)
-5. 18 Bunga Yang Disukai Lebah Madu. 
+5. 18 Bunga Yang Disukai Lebah Madu. [http://www.kebunpedia.com/threads/18-bunga-yang-disukai-lebah-madu.4595/](http://www.kebunpedia.com/threads/18-bunga-yang-disukai-lebah-madu.4595/)
