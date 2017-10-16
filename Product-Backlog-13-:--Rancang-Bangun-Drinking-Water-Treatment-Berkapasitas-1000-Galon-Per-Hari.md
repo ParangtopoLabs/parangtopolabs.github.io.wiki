@@ -1,6 +1,6 @@
 Anggota keluarga dengan jumlah 4 s.d 5 orang, mengkonsumsi rata-rata 3 galon perminggu, jadi untuk setiap kelurahan/desa untuk menentukan jumlah minimal kapasitas depo air minum per hari yang diperlukan adalah : 
 
-`((Jumlah Penduduk/4)*3)/30`
+`((Jumlah Penduduk/4)*3*4)/30`
 
 ## Referensi
 
