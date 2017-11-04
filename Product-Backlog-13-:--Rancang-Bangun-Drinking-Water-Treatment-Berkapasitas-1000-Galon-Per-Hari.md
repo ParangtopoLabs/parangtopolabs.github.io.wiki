@@ -1,3 +1,9 @@
+Idealnya, setiap Kelurahan/Desa memiliki Instalasi pengolahan air minum sendiri, sehingga, tidak perlu ada "import" air minum dari tempat lain, dari Desa lain, yang umumnya dipasok oleh perusahaan-perusahaan multinasional. 
+
+Bagaimana agar ide ini dapat diwujudkan ? 
+
+## Perkiraan Jumlah Produksi yang Dibutuhkan #
+
 Anggota keluarga dengan jumlah 4 s.d 5 orang, mengkonsumsi rata-rata 3 galon perminggu, jadi untuk setiap kelurahan/desa untuk menentukan jumlah minimal kapasitas depo air minum per hari yang diperlukan adalah : 
 
 `((Jumlah Penduduk/4)*3*4)/30`
