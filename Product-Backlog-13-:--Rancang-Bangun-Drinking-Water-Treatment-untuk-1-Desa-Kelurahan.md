@@ -1,3 +1,5 @@
+Awalnya, Product Backlog 13 ini berjudul : "Rancang Bangun Drinking Water Treatment Berkapasitas 1000 Galon Per Hari", karena kita menganggap, 1 Desa/Kelurahan, minimal membutuhkan minimal kapasitas 1000 Galon Per Hari.
+
 ## Semangat Pasal 33 UUD 1945 
 
 **Ayat 1**
